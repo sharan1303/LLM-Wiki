@@ -55,8 +55,8 @@ and flag drift when it has changed. Compute over the body only (everything after
 [Define 10-20 top-level tags for the domain. Add new tags here BEFORE using them.]
 
 Example for General Knowledge:
-- Fields: science, technology, history, culture, arts, philosophy
-- Topics: person, place, event, theory, invention
+- Fields: science, technology, history, culture, arts, philosophy, productivity
+- Topics: person, place, event, theory, invention, workflow, tools, preferences
 - Types: biography, timeline, analysis, review
 - Meta: comparison, controversy, prediction, summary
 
